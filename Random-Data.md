@@ -8,7 +8,7 @@ import (
 )
 
 func main() {
-        ioutil.WriteFile("random-test-file", []byte(randomString(536870912)), 0644)
+        ioutil.WriteFile("random-test-file", []byte(randomString(524288)), 0644)
 }
 
 func randomString(bytesize int) string {

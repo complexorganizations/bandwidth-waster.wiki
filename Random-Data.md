@@ -4,11 +4,11 @@ package main
 import (
         "crypto/rand"
         "fmt"
-        "io/ioutil"
+        "os"
 )
 
 func main() {
-        ioutil.WriteFile("random-test-file", []byte(randomString(524288)), 0644)
+        os.WriteFile("random-test-file", []byte(randomString(256)), 0644)
 }
 
 func randomString(bytesize int) string {
